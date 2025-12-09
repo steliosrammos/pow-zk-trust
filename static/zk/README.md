@@ -1,0 +1,1 @@
+Place compiled pow.wasm and pow.zkey here. They should be generated from circuits/pow.circom using @solarity/hardhat-zkit (or another SnarkJS-compatible pipeline) so the browser prover can fetch them at /zk/pow.wasm and /zk/pow.zkey.
