@@ -1,0 +1,8 @@
+{
+  "name": "pow-zk-trust",
+  "version": "0.0.0",
+  "private": true,
+  "devDependencies": {
+    "@solarity/hardhat-zkit": "^0.2.3"
+  }
+}
